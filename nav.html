@@ -1,0 +1,22 @@
+<ul>
+  <li><a href="artifact.html">Artifact</a></li>
+  <li><a href="code_review.html">Code Review</a></li>
+  <li><a href="skillset.html">Skillset</a></li>
+  <li><a href="narratives.html">Narratives</a></li>
+  <li><a href="self_assessment.html">Self-Assessment</a></li>
+</ul>
+
+<script>
+  $(function () {
+    // Get current page filename
+    let currentPage = window.location.pathname.split("/").pop() || "index.html";
+
+    // If on root, treat as index.html
+    if (currentPage === "" || currentPage === "#") {
+      currentPage = "index.html";
+    }
+
+    // Add active class to matching link
+    $('a[href="' + currentPage + '"]').addClass("active");
+  });
+</script>
